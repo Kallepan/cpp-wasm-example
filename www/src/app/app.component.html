@@ -1,0 +1,21 @@
+
+<div class="container">
+    <table>
+        @for (row of map; track $index) {
+            <tr class="row">
+                @for (cell of row; track $index) {
+                    <td class="cell">{{cell}}</td>
+                }
+            </tr>
+    
+        }
+    </table>
+</div>
+
+<div class="actions">
+    <button (click)="clickButton()">Test WASM Integration</button>
+    
+    <button (click)="simulateUniverse()">Simulate Universe</button>
+</div>
+
+<router-outlet />
